@@ -1,0 +1,8 @@
+# Replacement scenarios for the compare command, percent by mass of total cementitious material.
+# Made-up demonstration data.
+mix_id,slag_pct,fly_ash_pct,silica_fume_pct
+plain_cement,0,0,0
+slag_25,25,0,0
+slag_50,50,0,0
+fly_ash_25,0,25,0
+slag_30_silica_fume_5,30,0,5

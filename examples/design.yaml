@@ -1,0 +1,24 @@
+# Example design. These numbers are made up for demonstration; they are not from a real project.
+mix_id: example_25pct_slag
+
+# Design choices taken by the user from the governing document or from trial batches
+water: 160               # kg/m3, with aggregates saturated surface-dry
+w_cm: 0.40               # water / total cementitious materials, by mass
+air_pct: 6.0             # percent of concrete volume
+
+# Coarse aggregate: bulk volume of dry-rodded aggregate per m3 of concrete and its
+# dry-rodded (oven-dry) bulk density. Alternatively give coarse_aggregate_ssd in kg/m3.
+coarse_bulk_volume: 0.65
+coarse_dry_rodded_density: 1600   # kg/m3
+
+# Replacement, percent by mass of total cementitious material
+slag_pct: 25
+fly_ash_pct: 0
+silica_fume_pct: 0
+
+# Aggregate absorption, percent of oven-dry mass
+abs_coarse_pct: 1.0
+abs_fine_pct: 1.5
+
+# Relative densities: not given here, so config/defaults.yaml is used.
+# To override, add for example:  sg_slag: 2.87

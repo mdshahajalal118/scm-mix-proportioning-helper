@@ -1,0 +1,4 @@
+# Example designs, one per row. Made-up demonstration data. Empty cells take the defaults.
+mix_id,water,w_cm,air_pct,coarse_bulk_volume,coarse_dry_rodded_density,coarse_aggregate_ssd,slag_pct,fly_ash_pct,silica_fume_pct,abs_coarse_pct,abs_fine_pct,sg_fly_ash
+csv_25pct_slag,160,0.40,6.0,0.65,1600,,25,0,0,1.0,1.5,
+csv_20pct_fly_ash,165,0.45,5.5,,,1040,0,20,0,1.0,1.5,2.35
