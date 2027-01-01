@@ -1,0 +1,22 @@
+# Maximum SCM content, percent by mass of total cementitious material.
+#
+# IMPORTANT: every value below is a starting value. Set each one from the code edition
+# and the project specification that govern the work.
+
+max_replacement_pct:
+  # author's reading of the ACI 318 limits for concrete exposed to deicing chemicals (exposure class F3); confirm against the governing edition and the project specification
+  fly_ash: 25
+  # author's reading of the ACI 318 limits for concrete exposed to deicing chemicals (exposure class F3); confirm against the governing edition and the project specification
+  slag: 50
+  # author's reading of the ACI 318 limits for concrete exposed to deicing chemicals (exposure class F3); confirm against the governing edition and the project specification
+  silica_fume: 10
+  # author's reading of the ACI 318 limits for concrete exposed to deicing chemicals (exposure class F3); confirm against the governing edition and the project specification
+  total_scm: 50                    # fly ash + slag + silica fume
+  # author's reading of the ACI 318 limits for concrete exposed to deicing chemicals (exposure class F3); confirm against the governing edition and the project specification
+  fly_ash_plus_silica_fume: 35
+
+# Outside these bounds the tool prints a warning; it does not fail the mix.
+# Illustrative round numbers, not taken from any code. Set your own.
+warn_bounds:
+  w_cm: [0.30, 0.50]
+  cementitious_kg_m3: [300, 500]

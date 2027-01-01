@@ -1,0 +1,16 @@
+# Default relative densities (specific gravities).
+#
+# IMPORTANT: these are typical starting values only. Replace each one with the value
+# measured or certified for the actual material (mill certificate for cement and SCMs,
+# laboratory test for aggregates). A value given in the design file overrides the default.
+
+sg_cement: 3.15        # portland cement
+sg_slag: 2.90          # slag cement
+sg_fly_ash: 2.40       # fly ash; varies widely between sources
+sg_silica_fume: 2.20   # silica fume
+sg_coarse: 2.68        # coarse aggregate, saturated surface-dry basis
+sg_fine: 2.64          # fine aggregate, saturated surface-dry basis
+
+# Plausibility floor, not a code value (author's choice): the design is rejected when the
+# absolute volume left for fine aggregate is below this many m3 per m3 of concrete.
+min_fine_volume_m3: 0.15
