@@ -1,0 +1,8 @@
+material,mass_kg_m3,relative_density,volume_m3
+Cement,300.0000,3.1500,0.0952
+Slag cement,100.0000,2.9000,0.0345
+Water,160.0000,1.0000,0.1600
+Air,0.0000,,0.0600
+Coarse aggregate (SSD),1050.4000,2.6800,0.3919
+Fine aggregate (SSD),682.0146,2.6400,0.2583
+Total,2292.4146,,1.0000

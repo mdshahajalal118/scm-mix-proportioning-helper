@@ -1,0 +1,69 @@
+Mix: example_25pct_slag   (quantities per m3 of concrete, aggregates saturated surface-dry)
+Cementitious content: 160.0 / 0.400 = 400.0 kg/m3   (slag 25 %, fly ash 0 %, silica fume 0 % by mass)
+              material mass_kg_m3 relative_density volume_m3
+                Cement      300.0             3.15    0.0952
+           Slag cement      100.0             2.90    0.0345
+                 Water      160.0             1.00    0.1600
+                   Air        0.0                -    0.0600
+Coarse aggregate (SSD)     1050.4             2.68    0.3919
+  Fine aggregate (SSD)      682.0             2.64    0.2583
+                 Total     2292.4                -    1.0000
+
+Paste volume (water + cementitious): 0.2897 m3 = 29.0% of the concrete
+Paste and air:                       35.0%
+Mortar fraction (all but coarse):    60.8%
+Fresh density (unit weight):         2292 kg/m3
+w/cm check: 160.0 / 400.0 = 0.400
+
+Saved to results/example_design.csv
+
+Mix: example_25pct_slag
+Batch volume: 0.03 m3 (30 litres)
+Coarse aggregate: total moisture 0.50 %, absorption 1.00 %, free moisture -0.50 %
+  SSD mass            1050.4 x 0.03 = 31.512 kg
+  oven-dry mass       31.512 / (1 + 1.00/100) = 31.200 kg
+  mass to batch       31.200 x (1 + 0.50/100) = 31.356 kg
+  free water carried  31.356 - 31.512 = -0.156 kg
+Fine aggregate: total moisture 5.00 %, absorption 1.50 %, free moisture +3.50 %
+  SSD mass            682.0 x 0.03 = 20.460 kg
+  oven-dry mass       20.460 / (1 + 1.50/100) = 20.158 kg
+  mass to batch       20.158 x (1 + 5.00/100) = 21.166 kg
+  free water carried  21.166 - 20.460 = +0.706 kg
+Mixing water:
+  design water        160.0 x 0.03 = 4.800 kg
+  water to add        4.800 - (-0.156) - (+0.706) = 4.250 kg
+Check: w/cm = (4.250 -0.156 +0.706) / 12.000 = 0.400
+
+        material  ssd_kg  correction_kg  batch_kg
+          Cement   9.000          0.000     9.000
+     Slag cement   3.000          0.000     3.000
+Coarse aggregate  31.512         -0.156    31.356
+  Fine aggregate  20.460          0.706    21.166
+    Water to add   4.800         -0.550     4.250
+           Total  68.772          0.000    68.772
+
+Saved to results/example_batch.csv
+
+Mix: example_25pct_slag   SCM replacement, percent by mass of total cementitious material
+                                 check  value_pct  limit_pct status
+            Fly ash or other pozzolans        0.0       25.0   PASS
+                           Slag cement       25.0       50.0   PASS
+                           Silica fume        0.0       10.0   PASS
+Total of fly ash, slag and silica fume       25.0       50.0   PASS
+      Total of fly ash and silica fume        0.0       35.0   PASS
+
+SCM limits: all within the configured limits
+The limits are starting values. Confirm them against the governing code edition and the project specification.
+
+Held constant: water 160.0 kg/m3, w/cm 0.400, cementitious 400.0 kg/m3, air 6.0%, coarse aggregate 1050.4 kg/m3 (SSD)
+               mix_id  slag_pct  fly_ash_pct  silica_fume_pct  cement_kg  fine_agg_kg  paste_litres  density_kg_m3  fine_agg_change  paste_change  density_change
+         plain_cement       0.0          0.0              0.0      400.0        689.2         287.0         2299.6              0.0           0.0             0.0
+              slag_25      25.0          0.0              0.0      300.0        682.0         289.7         2292.4             -7.2           2.7            -7.2
+              slag_50      50.0          0.0              0.0      200.0        674.8         292.5         2285.2            -14.4           5.5           -14.4
+           fly_ash_25       0.0         25.0              0.0      300.0        663.0         296.9         2273.4            -26.2           9.9           -26.2
+slag_30_silica_fume_5      30.0          0.0              5.0      260.0        673.3         293.0         2283.7            -15.9           6.0           -15.9
+
+Saved to results/example_compare.csv
+
+Saved 4 mix(es) in Sustainable Materials Selector format to results/example_selector_mixes.csv
+Left out (that format has no silica fume column): slag_30_silica_fume_5

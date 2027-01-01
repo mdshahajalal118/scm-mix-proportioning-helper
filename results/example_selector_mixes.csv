@@ -1,0 +1,5 @@
+mix_id,cement,slag,fly_ash,water,superplasticizer,coarse_aggregate,fine_aggregate,age_days
+plain_cement,400.0,0.0,0.0,160.0,0,1050.4,689.2,28
+slag_25,300.0,100.0,0.0,160.0,0,1050.4,682.0,28
+slag_50,200.0,200.0,0.0,160.0,0,1050.4,674.8,28
+fly_ash_25,300.0,0.0,100.0,160.0,0,1050.4,663.0,28
